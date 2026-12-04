@@ -1,0 +1,58 @@
+name: Update forecast
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours; the script only re-forecasts after a new finished match
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-forecast even if no new match has finished"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run forecaster
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python -m atleti_forecast ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit new forecast
+        run: |
+          if [ -n "$(git status --porcelain data predictions README.md)" ]; then
+            git config user.name "atleti-forecast-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data predictions README.md
+            git commit -m "Forecast update: $(jq -r '.after_match.summary // "manual run"' predictions/latest.json)"
+            git push
+          else
+            echo "No changes."
+          fi
+
+  tests:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest && pytest -q
