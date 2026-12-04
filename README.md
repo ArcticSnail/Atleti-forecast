@@ -6,7 +6,7 @@ A fan-made forecasting system for **Atlético de Madrid**. After every match Atl
 <!-- FORECAST:START -->
 ### Next 3 matches: Atlético Madrid
 
-_Updated after **at Barça 1-2 (PD)** · generated 2026-12-04 13:10 UTC_
+_Updated after **at Barça 1-2 (PD)** · generated 2026-12-04 13:14 UTC_
 
 | Date (UTC) | Competition | Opponent | Venue | Win | Draw | Loss | Likely score |
 |---|---|---|---|---:|---:|---:|:---:|
