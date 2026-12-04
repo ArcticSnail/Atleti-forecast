@@ -1,0 +1,68 @@
+{
+  "team": "Atlético Madrid",
+  "generated_at": "2026-12-04T13:10:11+00:00",
+  "after_match": {
+    "match_id": 564857,
+    "utc_date": "2026-12-02T20:30:00+00:00",
+    "summary": "at Barça 1-2 (PD)"
+  },
+  "accuracy": {
+    "n": 0
+  },
+  "forecasts": [
+    {
+      "match_id": 564771,
+      "utc_date": "2026-12-06T20:00:00+00:00",
+      "competition": "PD",
+      "stage": "REGULAR_SEASON",
+      "opponent": "Real Betis Balompié",
+      "venue": "home",
+      "p_win": 0.5896,
+      "p_draw": 0.2194,
+      "p_loss": 0.191,
+      "xg_for": 1.89,
+      "xg_against": 0.97,
+      "likely_score": "1-0",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    },
+    {
+      "match_id": 575290,
+      "utc_date": "2026-12-09T20:00:00+00:00",
+      "competition": "CL",
+      "stage": "LEAGUE_STAGE",
+      "opponent": "PSV",
+      "venue": "away",
+      "p_win": 0.5072,
+      "p_draw": 0.2315,
+      "p_loss": 0.2613,
+      "xg_for": 1.77,
+      "xg_against": 1.21,
+      "likely_score": "1-1",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    },
+    {
+      "match_id": 564787,
+      "utc_date": "2026-12-13T13:00:00+00:00",
+      "competition": "PD",
+      "stage": "REGULAR_SEASON",
+      "opponent": "Valencia CF",
+      "venue": "home",
+      "p_win": 0.7,
+      "p_draw": 0.1893,
+      "p_loss": 0.1107,
+      "xg_for": 2.07,
+      "xg_against": 0.67,
+      "likely_score": "2-0",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    }
+  ]
+}
