@@ -1,36 +1,18 @@
 {
   "team": "Atlético Madrid",
-  "generated_at": "2026-12-07T03:32:15+00:00",
+  "generated_at": "2026-12-10T10:26:38+00:00",
   "after_match": {
-    "match_id": 564771,
-    "utc_date": "2026-12-06T20:00:00+00:00",
-    "summary": "vs Real Betis 5-6 (PD)"
+    "match_id": 575290,
+    "utc_date": "2026-12-09T20:00:00+00:00",
+    "summary": "at PSV 1-1 (CL)"
   },
   "accuracy": {
-    "n": 2,
-    "brier": 1.05,
-    "log_loss": 1.655,
+    "n": 5,
+    "brier": 0.972,
+    "log_loss": 1.545,
     "baseline_brier": 0.667
   },
   "forecasts": [
-    {
-      "match_id": 575290,
-      "utc_date": "2026-12-09T20:00:00+00:00",
-      "competition": "CL",
-      "stage": "LEAGUE_STAGE",
-      "opponent": "PSV",
-      "venue": "away",
-      "p_win": 0.5011,
-      "p_draw": 0.2257,
-      "p_loss": 0.2732,
-      "xg_for": 1.85,
-      "xg_against": 1.31,
-      "likely_score": "1-1",
-      "models": {
-        "dixon_coles": 1.0
-      },
-      "note": ""
-    },
     {
       "match_id": 564787,
       "utc_date": "2026-12-13T13:00:00+00:00",
@@ -38,11 +20,11 @@
       "stage": "REGULAR_SEASON",
       "opponent": "Valencia CF",
       "venue": "home",
-      "p_win": 0.6798,
-      "p_draw": 0.1922,
-      "p_loss": 0.128,
-      "xg_for": 2.1,
-      "xg_against": 0.78,
+      "p_win": 0.6621,
+      "p_draw": 0.2032,
+      "p_loss": 0.1347,
+      "xg_for": 2.02,
+      "xg_against": 0.79,
       "likely_score": "2-0",
       "models": {
         "dixon_coles": 1.0
@@ -56,11 +38,29 @@
       "stage": "REGULAR_SEASON",
       "opponent": "RC Celta de Vigo",
       "venue": "away",
-      "p_win": 0.4563,
-      "p_draw": 0.2591,
-      "p_loss": 0.2846,
-      "xg_for": 1.46,
-      "xg_against": 1.1,
+      "p_win": 0.4498,
+      "p_draw": 0.2657,
+      "p_loss": 0.2845,
+      "xg_for": 1.44,
+      "xg_against": 1.09,
+      "likely_score": "1-1",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    },
+    {
+      "match_id": 564807,
+      "utc_date": "2027-01-02T13:00:00+00:00",
+      "competition": "PD",
+      "stage": "REGULAR_SEASON",
+      "opponent": "Rayo Vallecano de Madrid",
+      "venue": "away",
+      "p_win": 0.5067,
+      "p_draw": 0.252,
+      "p_loss": 0.2412,
+      "xg_for": 1.6,
+      "xg_against": 1.02,
       "likely_score": "1-1",
       "models": {
         "dixon_coles": 1.0
