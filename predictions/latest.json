@@ -1,36 +1,18 @@
 {
   "team": "Atlético Madrid",
-  "generated_at": "2026-12-10T10:26:38+00:00",
+  "generated_at": "2026-12-13T23:49:23+00:00",
   "after_match": {
-    "match_id": 575290,
-    "utc_date": "2026-12-09T20:00:00+00:00",
-    "summary": "at PSV 1-1 (CL)"
+    "match_id": 564787,
+    "utc_date": "2026-12-13T13:00:00+00:00",
+    "summary": "vs Valencia 2-2 (PD)"
   },
   "accuracy": {
-    "n": 5,
-    "brier": 0.972,
-    "log_loss": 1.545,
+    "n": 9,
+    "brier": 1.044,
+    "log_loss": 1.589,
     "baseline_brier": 0.667
   },
   "forecasts": [
-    {
-      "match_id": 564787,
-      "utc_date": "2026-12-13T13:00:00+00:00",
-      "competition": "PD",
-      "stage": "REGULAR_SEASON",
-      "opponent": "Valencia CF",
-      "venue": "home",
-      "p_win": 0.6621,
-      "p_draw": 0.2032,
-      "p_loss": 0.1347,
-      "xg_for": 2.02,
-      "xg_against": 0.79,
-      "likely_score": "2-0",
-      "models": {
-        "dixon_coles": 1.0
-      },
-      "note": ""
-    },
     {
       "match_id": 564794,
       "utc_date": "2026-12-20T15:15:00+00:00",
@@ -38,11 +20,11 @@
       "stage": "REGULAR_SEASON",
       "opponent": "RC Celta de Vigo",
       "venue": "away",
-      "p_win": 0.4498,
-      "p_draw": 0.2657,
-      "p_loss": 0.2845,
+      "p_win": 0.4432,
+      "p_draw": 0.2691,
+      "p_loss": 0.2877,
       "xg_for": 1.44,
-      "xg_against": 1.09,
+      "xg_against": 1.11,
       "likely_score": "1-1",
       "models": {
         "dixon_coles": 1.0
@@ -56,12 +38,30 @@
       "stage": "REGULAR_SEASON",
       "opponent": "Rayo Vallecano de Madrid",
       "venue": "away",
-      "p_win": 0.5067,
-      "p_draw": 0.252,
-      "p_loss": 0.2412,
+      "p_win": 0.5064,
+      "p_draw": 0.2557,
+      "p_loss": 0.238,
       "xg_for": 1.6,
       "xg_against": 1.02,
       "likely_score": "1-1",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    },
+    {
+      "match_id": 564813,
+      "utc_date": "2027-01-10T00:00:00+00:00",
+      "competition": "PD",
+      "stage": "REGULAR_SEASON",
+      "opponent": "Real Racing Club de Santander",
+      "venue": "home",
+      "p_win": 0.785,
+      "p_draw": 0.1258,
+      "p_loss": 0.0892,
+      "xg_for": 3.16,
+      "xg_against": 1.05,
+      "likely_score": "3-1",
       "models": {
         "dixon_coles": 1.0
       },
