@@ -1,36 +1,18 @@
 {
   "team": "Atlético Madrid",
-  "generated_at": "2026-12-13T23:49:23+00:00",
+  "generated_at": "2026-12-20T20:06:10+00:00",
   "after_match": {
-    "match_id": 564787,
-    "utc_date": "2026-12-13T13:00:00+00:00",
-    "summary": "vs Valencia 2-2 (PD)"
+    "match_id": 564794,
+    "utc_date": "2026-12-20T15:15:00+00:00",
+    "summary": "at Celta 2-0 (PD)"
   },
   "accuracy": {
-    "n": 9,
-    "brier": 1.044,
-    "log_loss": 1.589,
+    "n": 12,
+    "brier": 0.897,
+    "log_loss": 1.391,
     "baseline_brier": 0.667
   },
   "forecasts": [
-    {
-      "match_id": 564794,
-      "utc_date": "2026-12-20T15:15:00+00:00",
-      "competition": "PD",
-      "stage": "REGULAR_SEASON",
-      "opponent": "RC Celta de Vigo",
-      "venue": "away",
-      "p_win": 0.4432,
-      "p_draw": 0.2691,
-      "p_loss": 0.2877,
-      "xg_for": 1.44,
-      "xg_against": 1.11,
-      "likely_score": "1-1",
-      "models": {
-        "dixon_coles": 1.0
-      },
-      "note": ""
-    },
     {
       "match_id": 564807,
       "utc_date": "2027-01-02T13:00:00+00:00",
@@ -38,10 +20,10 @@
       "stage": "REGULAR_SEASON",
       "opponent": "Rayo Vallecano de Madrid",
       "venue": "away",
-      "p_win": 0.5064,
-      "p_draw": 0.2557,
-      "p_loss": 0.238,
-      "xg_for": 1.6,
+      "p_win": 0.5192,
+      "p_draw": 0.25,
+      "p_loss": 0.2308,
+      "xg_for": 1.66,
       "xg_against": 1.02,
       "likely_score": "1-1",
       "models": {
@@ -51,17 +33,35 @@
     },
     {
       "match_id": 564813,
-      "utc_date": "2027-01-10T00:00:00+00:00",
+      "utc_date": "2027-01-09T13:00:00+00:00",
       "competition": "PD",
       "stage": "REGULAR_SEASON",
       "opponent": "Real Racing Club de Santander",
       "venue": "home",
-      "p_win": 0.785,
-      "p_draw": 0.1258,
-      "p_loss": 0.0892,
-      "xg_for": 3.16,
-      "xg_against": 1.05,
-      "likely_score": "3-1",
+      "p_win": 0.819,
+      "p_draw": 0.1102,
+      "p_loss": 0.0708,
+      "xg_for": 3.34,
+      "xg_against": 0.98,
+      "likely_score": "3-0",
+      "models": {
+        "dixon_coles": 1.0
+      },
+      "note": ""
+    },
+    {
+      "match_id": 564827,
+      "utc_date": "2027-01-17T00:00:00+00:00",
+      "competition": "PD",
+      "stage": "REGULAR_SEASON",
+      "opponent": "Real Sociedad de Fútbol",
+      "venue": "home",
+      "p_win": 0.7029,
+      "p_draw": 0.1677,
+      "p_loss": 0.1294,
+      "xg_for": 2.57,
+      "xg_against": 1.04,
+      "likely_score": "2-1",
       "models": {
         "dixon_coles": 1.0
       },
